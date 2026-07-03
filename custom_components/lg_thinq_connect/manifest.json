@@ -1,0 +1,12 @@
+{
+  "domain": "lg_thinq_connect",
+  "name": "LG ThinQ Connect",
+  "after_dependencies": [],
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://smartsolution.developer.lge.com/en/apiManage/thinq_connect",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "requirements": ["paho-mqtt>=2.0.0"],
+  "version": "0.1.0"
+}

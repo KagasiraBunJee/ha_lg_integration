@@ -1,0 +1,169 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "LG ThinQ Connect",
+        "description": "Use a Personal Access Token from https://connect-pat.lgthinq.com.",
+        "data": {
+          "token": "PAT token",
+          "region": "Region",
+          "country": "Country",
+          "poll_interval": "Poll interval",
+          "enable_realtime": "Use realtime MQTT updates"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate LG ThinQ Connect",
+        "description": "Enter a new Personal Access Token.",
+        "data": {
+          "token": "PAT token"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to LG ThinQ Connect.",
+      "invalid_auth": "The Personal Access Token was rejected.",
+      "no_air_conditioners": "No LG air conditioners were found on this ThinQ account."
+    },
+    "abort": {
+      "already_configured": "LG ThinQ Connect is already configured for this region and country.",
+      "reauth_successful": "Reauthentication was successful."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "enable_realtime": "Use realtime MQTT updates",
+          "poll_interval": "Poll interval"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "wind_step": {
+        "name": "Wind step"
+      },
+      "energy_today": {
+        "name": "Energy today"
+      },
+      "energy_month": {
+        "name": "Energy this month"
+      },
+      "energy_status": {
+        "name": "Energy API status"
+      },
+      "energy_error_code": {
+        "name": "Energy API error code"
+      },
+      "energy_message": {
+        "name": "Energy API message"
+      },
+      "energy_last_update": {
+        "name": "Energy API last update"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "pm1": {
+        "name": "PM1"
+      },
+      "pm25": {
+        "name": "PM2.5"
+      },
+      "pm10": {
+        "name": "PM10"
+      },
+      "total_pollution": {
+        "name": "Total pollution"
+      },
+      "total_pollution_level": {
+        "name": "Total pollution level"
+      },
+      "filter_remain_percent": {
+        "name": "Filter remaining"
+      },
+      "filter_used_time": {
+        "name": "Filter used time"
+      },
+      "filter_lifetime": {
+        "name": "Filter lifetime"
+      },
+      "sleep_timer": {
+        "name": "Sleep timer"
+      },
+      "sleep_timer_hours": {
+        "name": "Sleep timer hours"
+      },
+      "sleep_timer_minutes": {
+        "name": "Sleep timer minutes"
+      },
+      "start_timer": {
+        "name": "Start timer"
+      },
+      "stop_timer": {
+        "name": "Stop timer"
+      }
+    },
+    "binary_sensor": {
+      "water_full": {
+        "name": "Water full"
+      },
+      "power_save": {
+        "name": "Power save"
+      },
+      "display_light": {
+        "name": "Display light"
+      },
+      "air_clean": {
+        "name": "Air clean"
+      }
+    },
+    "switch": {
+      "power_save": {
+        "name": "Power save"
+      },
+      "air_clean": {
+        "name": "Air clean"
+      },
+      "display_light": {
+        "name": "Display light"
+      },
+      "air_flow_wind_direction": {
+        "name": "Vertical wind"
+      },
+      "wind_direction_air_guide": {
+        "name": "Air guide wind"
+      },
+      "wind_direction_swirl": {
+        "name": "Horizontal wind"
+      },
+      "wind_direction_high_ceiling": {
+        "name": "High ceiling wind"
+      },
+      "wind_direction_concentration": {
+        "name": "Concentration wind"
+      },
+      "wind_direction_auto_fit": {
+        "name": "Auto fit wind"
+      },
+      "wind_direction_forest": {
+        "name": "Forest wind"
+      }
+    },
+    "select": {
+      "air_quality_monitoring": {
+        "name": "Air quality monitoring"
+      }
+    },
+    "number": {
+      "vertical_wind_position": {
+        "name": "Vertical wind position"
+      },
+      "horizontal_wind_position": {
+        "name": "Horizontal wind position"
+      }
+    }
+  }
+}

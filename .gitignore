@@ -1,0 +1,27 @@
+.DS_Store
+.secrets/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local API/doc captures used while reverse engineering.
+Device Profile - LG Smart Solution API Developer.html
+Device Profile - LG Smart Solution API Developer_files/
+
+.devcontainer/hass-config/.HA_VERSION
+.devcontainer/hass-config/.ha_run.lock
+.devcontainer/hass-config/.cloud/
+.devcontainer/hass-config/.storage/
+.devcontainer/hass-config/backups/
+.devcontainer/hass-config/blueprints/
+.devcontainer/hass-config/custom_components
+.devcontainer/hass-config/deps/
+.devcontainer/hass-config/home-assistant.log*
+.devcontainer/hass-config/home-assistant_v2.db*
+.devcontainer/hass-config/known_devices.yaml
+.devcontainer/hass-config/secrets.yaml
+.devcontainer/hass-config/tts/

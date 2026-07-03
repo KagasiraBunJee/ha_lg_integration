@@ -1,0 +1,56 @@
+set_sleep_timer:
+  name: Set sleep timer
+  description: Set or clear an air conditioner sleep timer.
+  target:
+    entity:
+      integration: lg_thinq_connect
+      domain: climate
+  fields:
+    minutes:
+      name: Minutes
+      description: Timeout in minutes. Use 0 to clear the timer.
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 720
+          mode: box
+          unit_of_measurement: minutes
+
+set_start_timer:
+  name: Set start timer
+  description: Set or clear an air conditioner relative start timer.
+  target:
+    entity:
+      integration: lg_thinq_connect
+      domain: climate
+  fields:
+    minutes:
+      name: Minutes
+      description: Timeout in minutes. Use 0 to clear the timer.
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 1440
+          mode: box
+          unit_of_measurement: minutes
+
+set_stop_timer:
+  name: Set stop timer
+  description: Set or clear an air conditioner relative stop timer.
+  target:
+    entity:
+      integration: lg_thinq_connect
+      domain: climate
+  fields:
+    minutes:
+      name: Minutes
+      description: Timeout in minutes. Use 0 to clear the timer.
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 1440
+          mode: box
+          unit_of_measurement: minutes

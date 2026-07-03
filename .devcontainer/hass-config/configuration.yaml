@@ -1,0 +1,15 @@
+default_config:
+
+logger:
+  default: info
+  logs:
+    custom_components.lg_thinq_connect: debug
+
+homeassistant:
+  name: LG ThinQ Connect Dev
+  latitude: 50.4501
+  longitude: 30.5234
+  elevation: 179
+  unit_system: metric
+  time_zone: Europe/Kyiv
+  country: UA

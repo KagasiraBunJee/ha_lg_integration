@@ -1,0 +1,13 @@
+{
+  "name": "LG ThinQ Connect",
+  "render_readme": true,
+  "domains": [
+    "binary_sensor",
+    "climate",
+    "number",
+    "select",
+    "sensor",
+    "switch"
+  ],
+  "homeassistant": "2025.12.5"
+}
